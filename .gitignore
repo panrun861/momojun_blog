@@ -1,0 +1,15 @@
+# 忽略编译产生的文件
+target/
+**/target/
+*.class
+
+# 忽略 IDEA 的配置文件夹
+.idea/
+*.iml
+
+# 忽略 Mac 系统生成的垃圾文件
+.DS_Store
+
+# 忽略日志
+logs/
+*.log
