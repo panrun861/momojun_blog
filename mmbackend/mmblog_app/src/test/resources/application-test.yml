@@ -1,0 +1,41 @@
+server:
+  port: 8099
+
+spring:
+  # ----------------------------------------------------
+  # 新增：为了防止 Spring AI 报错，配置一个假的 Key
+  ai:
+    openai:
+      api-key: sk-dummy-key-for-test-only-123456
+  # ----------------------------------------------------
+
+  datasource:
+    username: root
+    password: "123456"
+    url: jdbc:mysql://127.0.0.1:13306/ai-agent-station-study?useUnicode=true&characterEncoding=utf8&autoReconnect=true&zeroDateTimeBehavior=convertToNull&serverTimezone=Asia/Shanghai&useSSL=true
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    type: com.zaxxer.hikari.HikariDataSource
+    hikari:
+      pool-name: Retail_HikariCP
+      minimum-idle: 15
+      idle-timeout: 180000
+      maximum-pool-size: 25
+      auto-commit: true
+      max-lifetime: 1800000
+      connection-timeout: 30000
+      connection-test-query: SELECT 1
+
+mybatis:
+  # 对应配置类中setConfigLocation的MyBatis核心配置文件路径
+  config-location: classpath:/mybatis/config/mybatis-config.xml
+  # 对应配置类中setMapperLocations的Mapper XML文件路径
+  mapper-locations: classpath:/mybatis/mapper/*.xml
+  # 修正：匹配实际实体类包路径
+  type-aliases-package: com.panr.mmblog.infrastructure.dao.po
+
+# 日志
+logging:
+  level:
+    root: info
+  config: classpath:logback-spring.xml
+

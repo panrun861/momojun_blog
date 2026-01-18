@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bf97348e-eee2-4452-b217-fcb1b3babfc3" name="更改" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/AiAgentAutoConfigProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/AiAgentAutoConfiguration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/AiAgentConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/DataSourceConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/GuavaConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/TaskJobAutoConfigBean.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/ThreadPoolConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/ThreadPoolConfigProperties.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/logback-spring.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/test/java/IAdminUserDaoTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_app/src/test/resources/application-test.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/adapter/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/adapter/port/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/adapter/repository/IAgentRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/adapter/repository/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/aggregate/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/entity/ArmoryCommandEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/entity/AutoAgentExecuteResultEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/entity/ExecuteCommandEntity.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/entity/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiAgentClientFlowConfigVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiAgentTaskScheduleVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiAgentVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiClientAdvisorVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiClientApiVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiClientModelVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiClientSystemPromptVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiClientToolMcpVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiClientVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/AiRagOrderVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/enums/AiAgentEnumVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/enums/AiClientAdvisorTypeEnumVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/enums/AiClientTypeEnumVO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/model/valobj/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/IAgentDispatchService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/IArmoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/IExecuteStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/IRagService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/ITaskService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/ArmoryService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/business/data/ILoadDataStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/business/data/impl/AiClientApiLoadDataStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/business/data/impl/AiClientLoadDataStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/business/data/impl/AiClientModelLoadDataStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/AbstractArmorySupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/AiClientAdvisorNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/AiClientApiNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/AiClientModelNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/AiClientNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/AiClientToolMcpNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/RootNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/factory/DefaultArmoryStrategyFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/armory/node/factory/element/RagAnswerAdvisor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/dispatch/AgentDispatchDispatchService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/AutoAgentExecuteStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/AbstractExecuteSupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/RootNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/Step1AnalyzerNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/Step2PrecisionExecutorNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/Step3QualitySupervisorNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/Step4LogExecutionSummaryNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/factory/DefaultAutoAgentExecuteStrategyFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/auto/step/step.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/fixed/FixedAgentExecuteStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/FlowAgentExecuteStrategy.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/step/AbstractExecuteSupport.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/step/RootNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/step/Step1McpToolsAnalysisNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/step/Step2PlanningNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/step/Step3ParseStepsNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/step/Step4ExecuteStepsNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/execute/flow/step/factory/DefaultFlowAgentExecuteStrategyFactory.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/rag/RagService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent/service/task/AiAgentTaskService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAdminUserAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAdminUserAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiAgentDataStatisticsAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiAgentDataStatisticsAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiAgentDrawAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiAgentDrawAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiAgentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiAgentService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientAdvisorAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientAdvisorAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientApiAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientApiAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientModelAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientModelAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientRagOrderAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientRagOrderAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientSystemPromptAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientSystemPromptAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientToolMcpAdminService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/IAiClientToolMcpAdminService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserLoginRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserLoginRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AdminUserResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentDrawConfigQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentDrawConfigQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentDrawConfigRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentDrawConfigRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentDrawConfigResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentDrawConfigResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiAgentResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientAdvisorQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientAdvisorQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientAdvisorRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientAdvisorRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientAdvisorResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientAdvisorResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientApiQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientApiQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientApiRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientApiRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientApiResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientApiResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientModelQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientModelQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientModelRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientModelRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientModelResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientModelResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRagOrderQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRagOrderQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRagOrderRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRagOrderRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRagOrderResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRagOrderResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientSystemPromptQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientSystemPromptQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientSystemPromptRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientSystemPromptRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientSystemPromptResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientSystemPromptResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientToolMcpQueryRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientToolMcpQueryRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientToolMcpRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientToolMcpRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientToolMcpResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AiClientToolMcpResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/ArmoryAgentRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/ArmoryAgentRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/ArmoryApiRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/ArmoryApiRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AutoAgentRequestDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/AutoAgentRequestDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/DataStatisticsResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/dto/DataStatisticsResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/resp/Response.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_api/src/main/java/com/panr/mmblog/api/resp/Response.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/Application.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/Application.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/application-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/application-test.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/admin_user_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/admin_user_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_draw_config_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_draw_config_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_flow_config_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_flow_config_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_task_schedule_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_agent_task_schedule_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_advisor_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_advisor_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_api_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_api_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_config_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_config_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_model_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_model_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_rag_order_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_rag_order_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_system_prompt_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_system_prompt_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_tool_mcp_mapper.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_app/src/main/resources/mybatis/mapper/ai_client_tool_mcp_mapper.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_domain/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_domain/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/adapter/port/package-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/adapter/port/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/adapter/repository/AgentRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/adapter/repository/AgentRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/adapter/repository/package-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/adapter/repository/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAdminUserDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAdminUserDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentDrawConfigDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentDrawConfigDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentFlowConfigDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentFlowConfigDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentTaskScheduleDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiAgentTaskScheduleDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientAdvisorDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientAdvisorDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientApiDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientApiDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientConfigDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientConfigDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientModelDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientModelDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientRagOrderDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientRagOrderDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientSystemPromptDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientSystemPromptDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientToolMcpDao.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/IAiClientToolMcpDao.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/package-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AdminUser.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AdminUser.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgent.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgent.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawEdges.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawEdges.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawHistory.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawHistory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawNodes.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawNodes.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawRelations.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentDrawRelations.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentFlowConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentFlowConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentTaskSchedule.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiAgentTaskSchedule.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClient.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClient.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientAdvisor.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientAdvisor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientApi.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientApi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientModel.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientModel.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientRagOrder.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientRagOrder.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientSystemPrompt.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientSystemPrompt.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientToolMcp.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/AiClientToolMcp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/package-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/dao/po/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/gateway/dto/package-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/gateway/dto/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/gateway/package-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/gateway/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/redis/package-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure/redis/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_trigger/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_trigger/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_trigger/src/main/java/com/panr/mmblog/trigger/http/admin/AiAgentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_trigger/src/main/java/com/panr/mmblog/trigger/http/admin/AiAgentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/common/Constants.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/common/Constants.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/enums/ResponseCode.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/enums/ResponseCode.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/exception/AppException.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/exception/AppException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/exception/BizException.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/exception/BizException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/TaskJob.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/TaskJob.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/config/TaskJobAutoConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/config/TaskJobAutoConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/config/TaskJobAutoProperties.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/config/TaskJobAutoProperties.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/model/TaskScheduleVO.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/model/TaskScheduleVO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/provider/ITaskDataProvider.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/provider/ITaskDataProvider.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/service/ITaskJobService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/service/ITaskJobService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/service/TaskJobService.java" beforeDir="false" afterPath="$PROJECT_DIR$/mmblog_type/src/main/java/com/panr/mmblog/type/job/service/TaskJobService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="38IfwOkGZaKXbDK9xmgZGREsdW8" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.IAdminUserDaoTest.executor": "Run",
+    "JUnit.IAdminUserDaoTest.testQueryById.executor": "Run",
+    "JUnit.IAdminUserDaoTest.testQueryByUsername.executor": "Run",
+    "JUnit.IAdminUserDaoTest.testQueryEnabledUsers.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.Application.executor": "Run",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/panr/Documents/javapro/momojun_blog/mmbackend/mmblog_app/src/main/resources",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/Users/panr/Documents/javapro/momojun_blog/mmbackend/mmblog_type/src/main/java/cn/bugstack/ai/Main.java",
+    "project.structure.last.edited": "模块",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/mmblog_app/src/main/resources" />
+      <recent name="$PROJECT_DIR$/mmblog_domain/src/main/java/com/panr/mmblog/domain/agent" />
+      <recent name="$PROJECT_DIR$/mmblog_app/src/main/java/com/panr/mmblog/config" />
+      <recent name="$PROJECT_DIR$/mmblog_app/src/test/resources" />
+      <recent name="$PROJECT_DIR$/mmblog_infrastructure/src/main/java/com/panr/mmblog/infrastructure" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.panr.mmblog.config" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.Application">
+    <configuration name="IAdminUserDaoTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mmblog_app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.panr.mmblog.infrastructure.dao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.panr.mmblog.infrastructure.dao" />
+      <option name="MAIN_CLASS_NAME" value="com.panr.mmblog.infrastructure.dao.IAdminUserDaoTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IAdminUserDaoTest.testQueryById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mmblog_app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.panr.mmblog.infrastructure.dao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.panr.mmblog.infrastructure.dao" />
+      <option name="MAIN_CLASS_NAME" value="com.panr.mmblog.infrastructure.dao.IAdminUserDaoTest" />
+      <option name="METHOD_NAME" value="testQueryById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IAdminUserDaoTest.testQueryByUsername" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mmblog_app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.panr.mmblog.infrastructure.dao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.panr.mmblog.infrastructure.dao" />
+      <option name="MAIN_CLASS_NAME" value="com.panr.mmblog.infrastructure.dao.IAdminUserDaoTest" />
+      <option name="METHOD_NAME" value="testQueryByUsername" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IAdminUserDaoTest.testQueryEnabledUsers" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="mmblog_app" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.panr.mmblog.infrastructure.dao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.panr.mmblog.infrastructure.dao" />
+      <option name="MAIN_CLASS_NAME" value="com.panr.mmblog.infrastructure.dao.IAdminUserDaoTest" />
+      <option name="METHOD_NAME" value="testQueryEnabledUsers" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="mmblog_app" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.panr.mmblog.Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.IAdminUserDaoTest.testQueryByUsername" />
+        <item itemvalue="JUnit.IAdminUserDaoTest.testQueryById" />
+        <item itemvalue="JUnit.IAdminUserDaoTest.testQueryEnabledUsers" />
+        <item itemvalue="JUnit.IAdminUserDaoTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.23774.435" />
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-IU-251.23774.435" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="bf97348e-eee2-4452-b217-fcb1b3babfc3" name="更改" comment="" />
+      <created>1768492244234</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768492244234</updated>
+      <workItem from="1768492245267" duration="3103000" />
+      <workItem from="1768543582554" duration="1499000" />
+      <workItem from="1768548267883" duration="753000" />
+      <workItem from="1768549177800" duration="48000" />
+      <workItem from="1768549235701" duration="4165000" />
+      <workItem from="1768554773316" duration="44000" />
+      <workItem from="1768554827688" duration="5095000" />
+      <workItem from="1768564755688" duration="2583000" />
+      <workItem from="1768569058436" duration="2299000" />
+      <workItem from="1768571878464" duration="852000" />
+      <workItem from="1768572773856" duration="18072000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/cn/bugstack/ai/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/api/src/main/java/cn/bugstack/ai/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/mmblog_api/src/main/java/cn/bugstack/ai/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/mmblog_trigger/src/main/java/cn/bugstack/ai/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
